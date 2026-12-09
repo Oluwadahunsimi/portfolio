@@ -744,11 +744,11 @@
             </button>
             <ul id="navMenu">
                 <li><a href="#home">Home</a></li>
-                <li><a href="#education">Education</a></li>
-                <li><a href="#projects">Projects</a></li>
                 <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
                 <li><a href="#skills">Skills</a></li>
                 <li><a href="#certifications">Certifications</a></li>
+                <li><a href="#education">Education</a></li>
             </ul>
         </div>
     </nav>
@@ -771,54 +771,113 @@
         </div>
     </section>
 
-    <!-- Education Section -->
-    <section id="education">
-        <h2>Education</h2>
+    <!-- Experience Section -->
+    <section id="experience">
+        <h2>Leadership & Work Experience</h2>
 
-        <div class="education-card">
-            <div class="education-header">
-                <div>
-                    <h3>Bachelor of Computer Science</h3>
-                    <p class="institution">McPherson University, Seriki Sotayo, Ogun State</p>
+        <div class="timeline">
+            <div class="timeline-item">
+                <div class="timeline-header">
+                    <div>
+                        <h3>Backend Engineer (Remote)</h3>
+                        <p class="company">DALM Labs (India)</p>
+                    </div>
+                    <span class="timeline-date">April 2026 – Present</span>
                 </div>
-                <span class="year">2024</span>
+                <ul>
+                    <li>Built and shipped a multi-tenant journey orchestration platform: 6 Python microservices (~34k LOC) running marketing automation over WhatsApp, SMS, Email, RCS and push for banking and e-commerce clients</li>
+                    <li>Designed the durable execution layer on Temporal.io so multi-day customer journeys (24h/48h waits, conditional branches, parallel fan-out) survive restarts and redeploys without losing in-flight state</li>
+                    <li>Authored @dalmlabs/analytics, a zero-dependency TypeScript browser SDK for first-party data collection: consent-gated identity, event batching, sendBeacon delivery on page-hide, exponential-backoff retry, offline queueing and localStorage durability. Published as an npm package and a drop-in script tag for Shopify/WordPress</li>
+                    <li>Built a webhook gateway (FastAPI) receiving Meta WhatsApp events at the edge, with tenant resolution, delivery-receipt ingestion, RabbitMQ fan-out, and a forensic raw-event store so no payload is ever lost to a parsing failure</li>
+                    <li>Built an AI gateway abstracting LLM calls (generate / classify / moderate / format) behind one provider-agnostic interface with full call auditing, plus automatic model fallback so provider overload degrades instead of failing</li>
+                    <li>Designed a stateless ingestion data plane that authenticates and enqueues only, pushing deduplication downstream to the warehouse, so an outage becomes a queue backlog rather than data loss</li>
+                    <li>Owned production: Docker Compose on AWS EC2, nginx, and a self-verifying deploy script that compares the running build fingerprint to source and fails loudly, eliminating silent stale-code deploys</li>
+                </ul>
             </div>
-            <p><strong>Academics:</strong> Second Class Upper</p>
-            <div class="coursework">
-                <h4>Key Courseworks</h4>
-                <p>Software Engineering, Database Systems, Web Technologies, Object-Oriented Programming, Data
-                    Structures, and System Analysis & Design.</p>
-            </div>
-            <div class="coursework">
-                <h4>Final Year Project</h4>
-                <p>Uni-Connect: An Automated Communication-Based Academic Support System for a University Community.</p>
-            </div>
-        </div>
 
-        <div class="education-card">
-            <div class="education-header">
-                <div>
-                    <h3>Professional Development</h3>
-                    <p class="institution">Aptech Computer Education</p>
+            <div class="timeline-item">
+                <div class="timeline-header">
+                    <div>
+                        <h3>Lead Engineer</h3>
+                        <p class="company">Pocketwize (<a href="https://getpocketwize.com" target="_blank" rel="noopener noreferrer">getpocketwize.com</a>)</p>
+                    </div>
+                    <span class="timeline-date">April 2026 – Present</span>
                 </div>
-                <span class="year">2023</span>
+                <ul>
+                    <li>Building Pocketwize, a personal finance app for Nigerians that turns bank transactions into clear spending insights, budgets and AI-powered money tips</li>
+                    <li>Built the mobile app in React Native (Expo, Redux Toolkit) for Android and iOS, with biometric app lock, push notifications and over-the-air updates</li>
+                    <li>Built the backend API in NestJS with PostgreSQL (Prisma), Redis and BullMQ background jobs, deployed with Docker on DigitalOcean</li>
+                    <li>Integrated bank account linking through Mono and bank-alert import from Gmail, with automatic transaction categorisation across Nigerian banks</li>
+                    <li>Added subscription plans with RevenueCat, an AI assistant, and a separate staff admin dashboard with role-based access</li>
+                </ul>
             </div>
-            <div class="coursework">
-                <h4>Courseworks</h4>
-                <p>Backend Development, Frontend Development, Database Management, Software Development.</p>
-            </div>
-        </div>
 
-        <div class="education-card">
-            <div class="education-header">
-                <div>
-                    <h3>Digital Skills Certification</h3>
-                    <p class="institution">Digital Skill Up Africa (DSA)</p>
+            <div class="timeline-item">
+                <div class="timeline-header">
+                    <div>
+                        <h3>Software Developer</h3>
+                        <p class="company">The Incubator Hub</p>
+                    </div>
+                    <span class="timeline-date">February 2025 – December 2025</span>
                 </div>
+                <ul>
+                    <li>Developed and manipulated LMS (Learning Management System) for 100,000+ students, ensuring
+                        scalability and optimal performance</li>
+                    <li>Manipulated and analyzed large-scale student data using Python to generate insights and improve
+                        system efficiency</li>
+                    <li>Built backend automation tools using Python and JavaScript to streamline administrative
+                        workflows</li>
+                    <li>Built dynamic websites using Next.js, JavaScript, and TypeScript</li>
+                    <li>Designed and implemented attendance extraction and reporting systems that improved operational
+                        efficiency</li>
+                </ul>
             </div>
-            <div class="coursework">
-                <h4>Courseworks</h4>
-                <p>Python Programming, Backend Development, Real-World Project Workflows.</p>
+
+            <div class="timeline-item">
+                <div class="timeline-header">
+                    <div>
+                        <h3>Frontend Developer</h3>
+                        <p class="company">SkillUp Global</p>
+                    </div>
+                    <span class="timeline-date">November 2024 – February 2025</span>
+                </div>
+                <ul>
+                    <li>Designed and developed responsive user interfaces for educational platform</li>
+                    <li>Worked with React and modern frontend technologies to create seamless user experiences</li>
+                    <li>Collaborated with backend teams to integrate APIs and improve application performance</li>
+                </ul>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-header">
+                    <div>
+                        <h3>Frontend Developer</h3>
+                        <p class="company">Dare Adeboye Foundation</p>
+                    </div>
+                    <span class="timeline-date">March 2025 – October 2025</span>
+                </div>
+                <ul>
+                    <li>Designed and developed responsive interfaces using Next.js and TypeScript</li>
+                    <li>Integrated backend APIs and improved platform usability and accessibility</li>
+                    <li>Worked closely with design teams to implement pixel-perfect UI components</li>
+                    <li>Developed responsive web applications using Next.js with seamless CMS integrations</li>
+                    <li>Collaborated with stakeholders to gather requirements and deliver impactful features</li>
+                </ul>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-header">
+                    <div>
+                        <h3>Full-Stack Developer</h3>
+                        <p class="company">Light Up Church (Reach4Christ)</p>
+                    </div>
+                    <span class="timeline-date">October 2025 – December 2025</span>
+                </div>
+                <ul>
+                    <li>Built a Progressive Web Application (PWA) using Remix.js and TypeScript</li>
+                    <li>Developed the official website for the 84 Days Programme for Pastor E.A. Adeboye</li>
+                    <li>Implemented responsive design principles and optimized performance for mobile devices</li>
+                </ul>
             </div>
         </div>
     </section>
@@ -867,6 +926,26 @@
             </div>
 
             <h2 style="margin-top: 4rem;">Projects I've Worked On</h2>
+
+            <div class="project-card">
+                <h3>Pocketwize — Personal Finance App</h3>
+                <p>A personal finance app for Nigerians: link your bank or import bank alerts, see where your money goes, set budgets and get AI-powered insights. Mobile app (React Native) and backend (NestJS, PostgreSQL) built by me.</p>
+                <div class="project-links">
+                    <a href="https://getpocketwize.com" target="_blank" rel="noopener noreferrer" class="project-link">
+                        <span>View Live Site</span>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3" />
+                        </svg>
+                    </a>
+                </div>
+                <div class="tags">
+                    <span class="tag">React Native</span>
+                    <span class="tag">NestJS</span>
+                    <span class="tag">PostgreSQL</span>
+                    <span class="tag">Fintech</span>
+                </div>
+            </div>
 
             <div class="project-card">
                 <h3>Skill Up Global Website</h3>
@@ -961,81 +1040,6 @@
             </div>
         </div>
     </section>
-    <!-- Experience Section -->
-    <section id="experience">
-        <h2>Leadership & Work Experience</h2>
-
-        <div class="timeline">
-            <div class="timeline-item">
-                <div class="timeline-header">
-                    <div>
-                        <h3>Software Developer</h3>
-                        <p class="company">The Incubator Hub</p>
-                    </div>
-                    <span class="timeline-date">February 2025 – December 2025</span>
-                </div>
-                <ul>
-                    <li>Developed and manipulated LMS (Learning Management System) for 100,000+ students, ensuring
-                        scalability and optimal performance</li>
-                    <li>Manipulated and analyzed large-scale student data using Python to generate insights and improve
-                        system efficiency</li>
-                    <li>Built backend automation tools using Python and JavaScript to streamline administrative
-                        workflows</li>
-                    <li>Built dynamic websites using Next.js, JavaScript, and TypeScript</li>
-                    <li>Designed and implemented attendance extraction and reporting systems that improved operational
-                        efficiency</li>
-                </ul>
-            </div>
-
-            <div class="timeline-item">
-                <div class="timeline-header">
-                    <div>
-                        <h3>Frontend Developer</h3>
-                        <p class="company">SkillUp Global</p>
-                    </div>
-                    <span class="timeline-date">November 2024 – February 2025</span>
-                </div>
-                <ul>
-                    <li>Designed and developed responsive user interfaces for educational platform</li>
-                    <li>Worked with React and modern frontend technologies to create seamless user experiences</li>
-                    <li>Collaborated with backend teams to integrate APIs and improve application performance</li>
-                </ul>
-            </div>
-
-            <div class="timeline-item">
-                <div class="timeline-header">
-                    <div>
-                        <h3>Frontend Developer</h3>
-                        <p class="company">Dare Adeboye Foundation</p>
-                    </div>
-                    <span class="timeline-date">March 2025 – October 2025</span>
-                </div>
-                <ul>
-                    <li>Designed and developed responsive interfaces using Next.js and TypeScript</li>
-                    <li>Integrated backend APIs and improved platform usability and accessibility</li>
-                    <li>Worked closely with design teams to implement pixel-perfect UI components</li>
-                    <li>Developed responsive web applications using Next.js with seamless CMS integrations</li>
-                    <li>Collaborated with stakeholders to gather requirements and deliver impactful features</li>
-                </ul>
-            </div>
-
-            <div class="timeline-item">
-                <div class="timeline-header">
-                    <div>
-                        <h3>Full-Stack Developer</h3>
-                        <p class="company">Light Up Church (Reach4Christ)</p>
-                    </div>
-                    <span class="timeline-date">October 2025 – December 2025</span>
-                </div>
-                <ul>
-                    <li>Built a Progressive Web Application (PWA) using Remix.js and TypeScript</li>
-                    <li>Developed the official website for the 84 Days Programme for Pastor E.A. Adeboye</li>
-                    <li>Implemented responsive design principles and optimized performance for mobile devices</li>
-                </ul>
-            </div>
-        </div>
-    </section>
-
     <!-- Skills Section -->
     <section class="alt" id="skills">
         <div class="container">
@@ -1148,6 +1152,58 @@
                     <h4>Backend, Frontend & Database Development Certificate (SIWES)</h4>
                     <p>Aptech Computer Education</p>
                 </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education">
+        <h2>Education</h2>
+
+        <div class="education-card">
+            <div class="education-header">
+                <div>
+                    <h3>Bachelor of Computer Science</h3>
+                    <p class="institution">McPherson University, Seriki Sotayo, Ogun State</p>
+                </div>
+                <span class="year">2024</span>
+            </div>
+            <p><strong>Academics:</strong> Second Class Upper</p>
+            <div class="coursework">
+                <h4>Key Courseworks</h4>
+                <p>Software Engineering, Database Systems, Web Technologies, Object-Oriented Programming, Data
+                    Structures, and System Analysis & Design.</p>
+            </div>
+            <div class="coursework">
+                <h4>Final Year Project</h4>
+                <p>Uni-Connect: An Automated Communication-Based Academic Support System for a University Community.</p>
+            </div>
+        </div>
+
+        <div class="education-card">
+            <div class="education-header">
+                <div>
+                    <h3>Professional Development</h3>
+                    <p class="institution">Aptech Computer Education</p>
+                </div>
+                <span class="year">2023</span>
+            </div>
+            <div class="coursework">
+                <h4>Courseworks</h4>
+                <p>Backend Development, Frontend Development, Database Management, Software Development.</p>
+            </div>
+        </div>
+
+        <div class="education-card">
+            <div class="education-header">
+                <div>
+                    <h3>Digital Skills Certification</h3>
+                    <p class="institution">Digital Skill Up Africa (DSA)</p>
+                </div>
+            </div>
+            <div class="coursework">
+                <h4>Courseworks</h4>
+                <p>Python Programming, Backend Development, Real-World Project Workflows.</p>
             </div>
         </div>
     </section>
